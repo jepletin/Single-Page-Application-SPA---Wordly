@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Words</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Your Everyday Dictionary Companion.</h1>
+
+        <form id="search-form">
+            <div class="search-box">
+                <input
+                 type="text"
+                 id="word-input"
+                  placeholder="Enter a word..."
+                  required
+                  >
+                  <button type="submit">Search</button>
+            </div>
+        </form>
+
+        <div id="result">
+
+            <h2 id="word"></h2>
+            <p id="phonetic"></p>
+    <p>
+        <i>Part of Speech:</i>
+        <span id="part-of-speech"></span>
+    </p>
+
+    <p>
+        <i>Definition:</i>
+        <span id="definition"></span>
+    </p>
+     <p>
+        <i>Example:</i>
+        <span id="example"></span>
+    </p>
+
+   
+    <p>
+        <i>Synonyms:</i>
+        <span id="synonyms"><i></i></span>
+    </p>
+
+    <p>
+        <i>Source:</i>
+        <a id="source" target="_blank"></a>
+    </p>
+
+
+            <button id="play-audio"  style="display: none;">
+                ▶ Play Pronunciation
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+</html> 
+
+
+
+
+
+
+
+
+
